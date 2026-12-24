@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Données volumineuses (Data ES)
+data/*.csv
+
+# Node / React (pour le Jour 2)
+node_modules/
+dist/
+
+# Fichiers système / IDE
+.DS_Store
+.vscode/
+
+# Autres
+idee.pdf
+plan.md
